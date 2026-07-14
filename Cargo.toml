@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+
+members = [
+    "crates/app",
+    "crates/core",
+    "crates/ui",
+    "crates/editor",
+    "crates/terminal",
+    "crates/git",
+    "crates/files",
+    "crates/project",
+    "crates/settings",
+    "crates/collaboration",
+    "crates/brain",
+    "crates/dashboard",
+]
